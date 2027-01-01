@@ -4,7 +4,7 @@ agp = "9.1.1"
 # Newer Kotlin than the one bundled with AGP 9.1.1 (2.2.10): with built-in Kotlin, putting it on the classpath is enough
 kotlin = "2.4.21"
 junit = "4.13.2"
-orgJson = "20260814"
+orgJson = "20261213"
 
 [libraries]
 kotlin-gradle-plugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
